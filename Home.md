@@ -1,1 +1,1 @@
-Welcome to the jimba wiki!
+## Welcome to the jimba wiki!
